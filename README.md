@@ -63,15 +63,50 @@ Rf = 15K *2=30KΩ
 3.	Measure the output wave frequency and amplitude.
 
 
-  **CIRCUIT DIAGRAM**
+  **CIRCUIT DIAGRAM**(RC)
+
+  
+<img width="375" height="337" alt="image" src="https://github.com/user-attachments/assets/ae5285d6-8efe-4a00-92d8-88f4a626842b" />
 
 
   **MODEL GRAPH:**
 
+  <img width="397" height="192" alt="image" src="https://github.com/user-attachments/assets/6be03ebd-de62-4b7b-ad16-1d40123654c7" />
+
+
 
   **TABULATION:**
- 
+  
 
+  <img width="425" height="170" alt="image" src="https://github.com/user-attachments/assets/de7014fd-e57e-4d18-9cb1-2d9f0137b981" />
+
+  
+  **graph**
+
+  
+  <img width="485" height="266" alt="image" src="https://github.com/user-attachments/assets/58deca3a-aff3-49bc-8f05-52e0613e9daa" />
+
+
+  
+  **CIRCUIT DIAGRAM**(WEIN)
+
+  <img width="402" height="352" alt="image" src="https://github.com/user-attachments/assets/36eb843b-232f-4fee-b6dd-7a9adaaa252e" />
+
+
+
+  **MODEL GRAPH:**
+  
+
+<img width="455" height="191" alt="image" src="https://github.com/user-attachments/assets/3be4dd8f-addd-481d-94e8-fc2b94a54a51" />
+
+  **TABULATION:**
+  
+
+  <img width="465" height="150" alt="image" src="https://github.com/user-attachments/assets/0c4c2f1c-8118-40c2-937e-99c38acada4c" />
+
+  **graph**
+
+<img width="485" height="342" alt="image" src="https://github.com/user-attachments/assets/d7c6f1fb-67eb-4a87-ad54-5eb68d3c0ac9" />
 
 
 
